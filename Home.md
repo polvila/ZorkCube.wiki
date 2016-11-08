@@ -22,9 +22,10 @@ G -> H -> I -> G
 
 After three movements all return to their starting position. So, the rooms has a code formed by nine numbers. With that numbers and with the number of times that the rooms have changed, you can know which is your position inside the 3x3 cube. Assuming room A on the (0,0,0) position. 
 
-Moreover, some rooms have traps and items to avoid die with that traps. So, you can use the following actions to get to the exit. 
+Moreover, some rooms have traps and items to avoid die with that traps. So, you can use the following commands to get to the exit. 
 
-`look` or `l` -> You can 
+`help` -> To show the possible commands.
+`look` or `l` -> To see all the elements in the room.
 
 
 
