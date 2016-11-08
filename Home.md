@@ -16,9 +16,9 @@ There are nine rooms inside a big 3x3 cube connected as showed above:
 ## Gameplay
 You will start in the C room and you have to go to the H room, where there is the exit, but the rooms change its position. Every three inputs, the rooms change the position with other rooms accordingly with the following scheme:
 
-A -> B -> C -> A
-D -> E -> F -> D
-G -> H -> I -> G 
+A -> B -> C -> A\n
+D -> E -> F -> D\n
+G -> H -> I -> G\n
 
 After three movements all return to their starting position. So, the rooms has a code formed by nine numbers. With that numbers and with the number of times that the rooms have changed, you can know which is your position inside the 3x3 cube. Assuming room A on the (0,0,0) position. 
 
