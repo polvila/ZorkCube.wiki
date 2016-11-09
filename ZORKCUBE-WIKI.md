@@ -9,7 +9,7 @@ Your goal is to get out of the big cube.
 
 There are nine rooms inside a big 3x3 cube connected as showed above:
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="wspZMBe"><a href="//imgur.com/wspZMBe"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![ZorkCubeMap](http://i.imgur.com/wspZMBe.png)
 
 ## Gameplay
 You will start in the C room and you have to go to the H room, where there is the exit, but the rooms change its position. Every three inputs, the rooms change its position with other rooms accordingly with the following scheme:
