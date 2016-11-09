@@ -24,7 +24,7 @@ After three movements all return to their starting position. So, the rooms has a
 
 Moreover, some rooms have traps and items to avoid die with that traps. So, you can use the following commands to get to the exit. 
 
-`help` -> To print the possible commands and its description. 
+`help` -> To print the possible commands and its description.  
 `info` -> To print information which might give some idea of what the game is about.  
 `quit` or `q` -> To ask whether you wish to continue playing.  
 `inventory` or `i` -> To list the objects in your possession.  
