@@ -8,7 +8,7 @@ Your goal is to get out of the big cube.
 ## Map
 
 There are nine rooms inside a big 3x3 cube connected as showed above:
-
+![ZorkCubeMap](http://imgur.com/a/7EJn0)
 
 
 ## Gameplay
