@@ -1,5 +1,3 @@
-# ZORKCUBE
-
 ## Theme
 You wake up in a white room and you do not know how you got there. The room has six exits but someones are blocked. Every some actions, you feel that the room has been moved. 
 
