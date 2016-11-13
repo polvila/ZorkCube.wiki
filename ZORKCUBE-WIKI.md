@@ -29,8 +29,6 @@ Moreover, some rooms have traps and items to avoid die with that traps. So, you 
 `look` or `l` -> To print a description of your surroundings.  
 `diagnose` -> To report your status.  
 `take someObject` -> To put someObject on your inventory.  
-`equip someObject` -> To equip an object from your inventory. You can only equip one item.  
-`unequip` -> To unequip the equiped item and put it in your inventory again.  
 `drop someObject` -> To drop someObject from your inventory in the current room.  
 `goto [north|east|west|south|up|down]` -> To show the identification of the room that you want to go and ask whether you are sure to go to that room.  
 `open someObject` -> To open someObject in the actual room.  
